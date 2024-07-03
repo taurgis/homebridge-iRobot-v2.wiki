@@ -21,32 +21,46 @@ This icon allows you to select a plugin version to install. The latest beta vers
 
 If Homebridge is installed using Docker, use the following commands.
 
+To install the alpha version:
+
+```bash
+docker exec <container-name> npm install homebridge-irobot-v2@alpha
+```
+
+
 To install the beta version:
 
 ```bash
-docker exec <container-name> npm install homebridge-irobot@beta
+docker exec <container-name> npm install homebridge-irobot-v2@beta
 ```
 
 To revert to the latest stable version:
 
 ```bash
-docker exec <container-name> npm install homebridge-irobot@latest
+docker exec <container-name> npm install homebridge-irobot-v2@latest
 ```
 
 ### Homebridge (CLI)
 
 These commands will only work if you use a platform that installs plugins globally.
 
+To install the alpha, you can run the following command in your Homebridge terminal. 
+
+```bash
+sudo npm install homebridge-irobot-v2@alpha -g
+```
+
+
 To install the beta, you can run the following command in your Homebridge terminal. 
 
 ```bash
-sudo npm install homebridge-irobot@beta -g
+sudo npm install homebridge-irobot-v2@beta -g
 ```
 
 You can just run the following command in your Homebridge terminal to revert to the stable version.
 
 ```bash
-sudo npm install homebridge-irobot@latest -g
+sudo npm install homebridge-irobot-v2@latest -g
 ```
 
 You will need to restart Homebridge each time you change the version of the plugin.
