@@ -9,7 +9,8 @@ This guide will walk you through how to use room-by-room support.
    > Note: Maps will start at 0 and increase by 1 for every map you start on your Roomba.
 3. **Rename the new switch:** You can repeat this process for each room.
 4. **Configure the rooms:** Once you have configured all the rooms, you can select all the rooms you want your Roomba to clean.
-5. **Switch from auto to manual:** Change the blue switch from auto (blue) to manual (grey).
+5. **Switch from auto to manual:** Change the blue switch from auto (blue) to manual (grey). 
+   > Note: This should happen automatically when rooms are switched on / off.
 6. **Turn on the main switch (fan).**
 
 ## Screenshots
