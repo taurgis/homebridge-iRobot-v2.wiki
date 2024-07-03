@@ -14,5 +14,5 @@ This guide will walk you through how to use room-by-room support.
 
 ## Screenshots
 
-![IMG_7091](https://github.com/taurgis/homebridge-iRobot-v2/assets/2530193/0d5ad13a-c8f6-4ce4-b514-00bfba3b85ad)
-![IMG_7092](https://github.com/taurgis/homebridge-iRobot-v2/assets/2530193/87cd83f1-db3b-4243-80a0-e66391255ad6)
+<img src="https://github.com/taurgis/homebridge-iRobot-v2/assets/2530193/0d5ad13a-c8f6-4ce4-b514-00bfba3b85ad" alt="drawing" width="200"/>
+<img src="https://github.com/taurgis/homebridge-iRobot-v2/assets/2530193/87cd83f1-db3b-4243-80a0-e66391255ad6" alt="drawing" width="200"/>
