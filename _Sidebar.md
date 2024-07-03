@@ -9,9 +9,9 @@
 * [[Room By Room]]
 
 **Features**
-* [Supported Devices](https://github.com/bloomkd46/homebridge-iRobot#supported-devices)
+* [Supported Devices](https://github.com/taurgis/homebridge-iRobot-v2#supported-devices)
 
 **Help/About**
 
-- [Support Request](https://github.com/bloomkd46/homebridge-iRobot/issues/new/choose)
-- [Changelog](https://github.com/bloomkd46/homebridge-iRobot/blob/latest/CHANGELOG.md)
+- [Support Request](https://github.com/taurgis/homebridge-iRobot-v2/issues/new/choose)
+- [Changelog](https://github.com/taurgis/homebridge-iRobot-v2/blob/latest/CHANGELOG.md)
