@@ -1,4 +1,3 @@
-Welcome to the homebridge-iRobot-v2 wiki!
 <p align="center">
  <a href="https://github.com/taurgis/homebridge-iRobo-v2"><img alt="Homebridge iRobot" src="https://user-images.githubusercontent.com/75853497/143301930-e2f3bc9a-9f0d-4e03-95f8-c69769712ca5.png" width="600px"></a>
 </p>
