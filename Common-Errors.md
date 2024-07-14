@@ -1,3 +1,8 @@
+# My roomba keeps disconnecting, reconnecting in a loop (filling up the logs)
+This behaviour is usually caused by other third-party plug-ins connecting to the Roomba via MQTT. Unfortunately, all Roombas only seem to support one client at a time, disconnecting any other clients trying to connect.
+
+To eliminate this nasty behaviour, you must choose which plug-in you will use to manage your Roombas. (Hopefully this one)
+
 # Error32: Smart Map mismatch
 
 If you recently updated your Smart map, the room switches in HomeKit have most likely yet to be updated with this latest information. When you change the map (or accept suggestions), an internal ID changes and this is stored in Homebridge. To pass the update into Homebridge (and Homekit), you must re-run the room commands via the App.
