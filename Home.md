@@ -84,7 +84,7 @@ Once the latest iOS 18 update is released, I will update the plugin to support t
 
 ### Help/About
 
-- [Common Errors](../../wiki/Common-Errors)
+- [Common Errors](https://github.com/taurgis/homebridge-iRobot-v2/wiki/Common-Errors)
 - [Support Request](../../issues/new/choose)
 - [Changelog](/CHANGELOG.md)
 
