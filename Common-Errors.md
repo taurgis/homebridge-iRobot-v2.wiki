@@ -24,8 +24,7 @@ If you recently updated your Smart map, the room switches in HomeKit have most l
 
 # I have a switch on my Roomba referencing a map I no longer have
 
-For now the only solution is to clear all your cached accessories from Homebridge.
+For now, the only solution is to clear the cached accessory in Homebridge.
 
+![Screenshot 2024-07-15 at 20 12 41](https://github.com/user-attachments/assets/6d08f0b7-2fff-4b78-b49b-cb7c40c118d8)
 
-
-![](https://user-images.githubusercontent.com/3979615/73893711-86305a00-48ce-11ea-9f45-19ccca866e16.png)
