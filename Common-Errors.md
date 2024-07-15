@@ -21,3 +21,11 @@ Example:
 If you recently updated your Smart map, the room switches in HomeKit have most likely yet to be updated with this latest information. When you change the map (or accept suggestions), an internal ID changes and this is stored in Homebridge. To pass the update into Homebridge (and Homekit), you must re-run the room commands via the App.
 
 <img src="https://github.com/user-attachments/assets/c6ffc23b-7122-4ee7-a26d-8326cc4705e8" width="300" />
+
+# I have a switch on my Roomba referencing a map I no longer have
+
+For now the only solution is to clear all your cached accessories from Homebridge.
+
+
+
+![](https://user-images.githubusercontent.com/3979615/73893711-86305a00-48ce-11ea-9f45-19ccca866e16.png)
